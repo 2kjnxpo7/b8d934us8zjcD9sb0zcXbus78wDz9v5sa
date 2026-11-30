@@ -13,10 +13,14 @@ alteração foi feita. Cada arquivo segue a licença da sua fonte, indicada abai
 - Kermany D, Zhang K, Goldbaum M. Labeled Optical Coherence Tomography (OCT) and Chest X-Ray Images for
   Classification. Mendeley Data, v2 (2018). https://doi.org/10.17632/rscbjbr9sj.2 (CC BY 4.0).
 - Wikimedia Commons: autor e licença de cada arquivo na tabela; a página de origem traz o texto completo.
+- Radiopaedia: Case courtesy of Dr Henry Knipe, Radiopaedia.org, rID: 31525 (https://radiopaedia.org/cases/31525),
+  "Normal chest x-ray". Licença CC BY-NC-SA 3.0: uso não comercial, com este crédito e pela mesma licença.
+  As duas imagens são cópias tal como reproduzidas em material didático que cita o caso, sem alteração nossa.
 
 Licenças: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ ·
 CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · CC0 https://creativecommons.org/publicdomain/zero/1.0/ ·
-domínio público (PD-US-Medical imaging) https://commons.wikimedia.org/wiki/Template:PD-US-Medical_imaging
+domínio público (PD-US-Medical imaging) https://commons.wikimedia.org/wiki/Template:PD-US-Medical_imaging ·
+CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/
 
 | Arquivo | Fonte | Identificação na fonte | Autor | Licença | Origem |
 |---|---|---|---|---|---|
@@ -24,6 +28,8 @@ domínio público (PD-US-Medical imaging) https://commons.wikimedia.org/wiki/Tem
 | rx-torax-pa-2.jpg | Wikimedia Commons | File:Chest Xray PA 3-8-2010.png | Stillwaterising | CC0 | https://commons.wikimedia.org/wiki/File:Chest_Xray_PA_3-8-2010.png |
 | rx-torax-pa-3.jpg | Wikimedia Commons | File:Rx tórax normal F.JPG | SCiardullo | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Rx_t%C3%B3rax_normal_F.JPG |
 | rx-torax-pa-4.jpg | Wikimedia Commons | File:Chest x-ray plain film normal.jpg | Ptrump16 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chest_x-ray_plain_film_normal.jpg |
+| rx-torax-pa-6.jpg | Radiopaedia | rID: 31525, frontal | Dr Henry Knipe | CC BY-NC-SA 3.0 | https://radiopaedia.org/cases/31525 |
+| rx-torax-perfil-3.jpg | Radiopaedia | rID: 31525, lateral | Dr Henry Knipe | CC BY-NC-SA 3.0 | https://radiopaedia.org/cases/31525 |
 | rx-torax-pa-5.jpg | Wikimedia Commons | File:Medical X-Ray imaging IUQ05 nevit.jpg | Nevit Dilmen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_IUQ05_nevit.jpg |
 | rx-torax-ap-1.jpg | Wikimedia Commons | File:Medical X-Ray imaging ACJ02 nevit.jpg | Nevit Dilmen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_ACJ02_nevit.jpg |
 | rx-torax-ap-2.jpg | Wikimedia Commons | File:Medical X-Ray imaging ACW02 nevit.jpg | Nevit Dilmen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_ACW02_nevit.jpg |
