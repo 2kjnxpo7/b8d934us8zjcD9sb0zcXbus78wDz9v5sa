@@ -16,6 +16,9 @@ alteração foi feita. Cada arquivo segue a licença da sua fonte, indicada abai
 - Radiopaedia: Case courtesy of Dr Henry Knipe, Radiopaedia.org, rID: 31525 (https://radiopaedia.org/cases/31525),
   "Normal chest x-ray". Licença CC BY-NC-SA 3.0: uso não comercial, com este crédito e pela mesma licença.
   As duas imagens são cópias tal como reproduzidas em material didático que cita o caso, sem alteração nossa.
+- Radiopaedia: Case courtesy of Amanda Er, Radiopaedia.org, rID: 85561 (https://radiopaedia.org/cases/85561),
+  "Normal ribs series". Licença CC BY-NC-SA 3.0: uso não comercial, com este crédito e pela mesma licença.
+  A imagem é a do caso no tamanho original (731x788 px), só regravada em JPEG.
 
 Licenças: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ ·
 CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · CC0 https://creativecommons.org/publicdomain/zero/1.0/ ·
@@ -42,6 +45,7 @@ CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/
 | rx-torax-ap-9.jpg | Kermany et al., Mendeley Data v2 (ChestXRay2017) | chest_xray/train/NORMAL/NORMAL2-IM-1285-0001.jpeg | Daniel Kermany, Kang Zhang, Michael Goldbaum | CC BY 4.0 | https://data.mendeley.com/datasets/rscbjbr9sj/2 |
 | rx-torax-perfil-1.jpg | Wikimedia Commons | File:Normal lateral chest radiograph (X-ray).jpg | Mikael Häggström | CC0 | https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg |
 | rx-torax-perfil-2.jpg | Wikimedia Commons | File:Chest x-ray - lateral view.jpg | O'Dea | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Chest_x-ray_-_lateral_view.jpg |
+| rx-costelas-obliqua-1.jpg | Radiopaedia | rID: 85561, left anterior oblique | Amanda Er | CC BY-NC-SA 3.0 | https://radiopaedia.org/cases/85561 |
 | rx-ombro-ap-1.jpg | Wikimedia Commons | File:Anteroposterior glenoid (Grashey view) X-ray of a normal shoulder.jpg | Mikael Häggström | CC0 | https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_(Grashey_view)_X-ray_of_a_normal_shoulder.jpg |
 | rx-ombro-ap-2.jpg | Wikimedia Commons | File:Ap CR shoulder.jpg | RSatUSZ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ap_CR_shoulder.jpg |
 | rx-ombro-ap-3.jpg | Wikimedia Commons | File:2018 Zdjęcie rentgenowskie lewego stawu barkowego.jpg | Jacek Halicki | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2018_Zdj%C4%99cie_rentgenowskie_lewego_stawu_barkowego.jpg |
