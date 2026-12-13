@@ -23,6 +23,9 @@ alteração foi feita. Cada arquivo segue a licença da sua fonte, indicada abai
   "Normal hemithorax". Licença CC BY-NC-SA 3.0: uso não comercial, com este crédito e pela mesma licença.
 - Radiopaedia: Case courtesy of Gni Liew, Radiopaedia.org, rID: 166774 (https://radiopaedia.org/cases/166774),
   "Normal rib series". Licença CC BY-NC-SA 3.0: uso não comercial, com este crédito e pela mesma licença.
+- Radiopaedia: Case courtesy of Gni Liew, Radiopaedia.org, rID: 155888 (https://radiopaedia.org/cases/155888),
+  "Normal scapular series". Licença CC BY-NC-SA 3.0: uso não comercial, com este crédito e pela mesma licença.
+  As duas imagens são as do botão de download do caso, no tamanho em que vieram (861x797 e 620x827 px), só regravadas em JPEG.
 
 Licenças: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ ·
 CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · CC0 https://creativecommons.org/publicdomain/zero/1.0/ ·
@@ -71,6 +74,8 @@ CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/
 | rx-ombro-perfil-1.jpg | Wikimedia Commons | File:Y-projection X-ray of a normal shoulder.jpg | Mikael Häggström | CC0 | https://commons.wikimedia.org/wiki/File:Y-projection_X-ray_of_a_normal_shoulder.jpg |
 | rx-ombro-perfil-2.jpg | Wikimedia Commons | File:Y CR shoulder.jpg | RSatUSZ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Y_CR_shoulder.jpg |
 | rx-ombro-axial-1.jpg | Wikimedia Commons | File:Transaxillary CR shoulder.jpg | RSatUSZ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Transaxillary_CR_shoulder.jpg |
+| rx-escapula-ap-1.jpg | Radiopaedia | rID: 155888, Frontal | Gni Liew | CC BY-NC-SA 3.0 | https://radiopaedia.org/cases/155888 |
+| rx-escapula-perfil-1.jpg | Radiopaedia | rID: 155888, Lateral | Gni Liew | CC BY-NC-SA 3.0 | https://radiopaedia.org/cases/155888 |
 | rx-clavicula-ap-1.jpg | Wikimedia Commons | File:Prominenter Processus conoideus der Clavicula 45M - CR ap - 001.jpg | Hellerhoff | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Prominenter_Processus_conoideus_der_Clavicula_45M_-_CR_ap_-_001.jpg |
 | rx-clavicula-ap-2.jpg | Wikimedia Commons | File:AP radiograph demonstrating companion shadow of the clavicle.jpg | Jto410 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:AP_radiograph_demonstrating_companion_shadow_of_the_clavicle.jpg |
 | rx-braco-ap-1.jpg | Wikimedia Commons | File:Tuberositas deltoidea 71W - CR - 001.jpg | Hellerhoff | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Tuberositas_deltoidea_71W_-_CR_-_001.jpg |
